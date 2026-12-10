@@ -1,0 +1,7 @@
+[
+ {"case_id":"case-1","stage":"applied","at":"2026-01-01T00:00:00Z"},
+ {"case_id":"case-1","stage":"screened","at":"2026-01-02T00:00:00Z"},
+ {"case_id":"case-1","stage":"interviewed","at":"2026-01-03T00:00:00Z"},
+ {"case_id":"case-2","stage":"applied","at":"2026-01-01T00:00:00Z"},
+ {"case_id":"case-2","stage":"withdrawn","at":"2026-01-03T00:00:00Z"}
+]

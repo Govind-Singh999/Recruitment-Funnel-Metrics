@@ -1,0 +1,22 @@
+test_after_terminal (test_funnel_metrics.FunnelTests.test_after_terminal) ... ok
+test_bad_id (test_funnel_metrics.FunnelTests.test_bad_id) ... ok
+test_cohort_conversion (test_funnel_metrics.FunnelTests.test_cohort_conversion) ... ok
+test_duplicate (test_funnel_metrics.FunnelTests.test_duplicate) ... ok
+test_empty (test_funnel_metrics.FunnelTests.test_empty) ... ok
+test_equal_instant (test_funnel_metrics.FunnelTests.test_equal_instant) ... ok
+test_extra_data (test_funnel_metrics.FunnelTests.test_extra_data) ... ok
+test_full_path (test_funnel_metrics.FunnelTests.test_full_path) ... ok
+test_median (test_funnel_metrics.FunnelTests.test_median) ... ok
+test_missing_start (test_funnel_metrics.FunnelTests.test_missing_start) ... ok
+test_naive (test_funnel_metrics.FunnelTests.test_naive) ... ok
+test_no_ids_in_output (test_funnel_metrics.FunnelTests.test_no_ids_in_output) ... ok
+test_out_of_order (test_funnel_metrics.FunnelTests.test_out_of_order) ... ok
+test_skip (test_funnel_metrics.FunnelTests.test_skip) ... ok
+test_terminal (test_funnel_metrics.FunnelTests.test_terminal) ... ok
+test_timezone (test_funnel_metrics.FunnelTests.test_timezone) ... ok
+test_unknown_stage (test_funnel_metrics.FunnelTests.test_unknown_stage) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.001s
+
+OK

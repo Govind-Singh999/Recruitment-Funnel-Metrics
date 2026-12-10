@@ -1,0 +1,34 @@
+{
+  "cases": 2,
+  "reached": {
+    "applied": 2,
+    "screened": 1,
+    "interviewed": 1,
+    "offered": 0,
+    "hired": 0,
+    "withdrawn": 1,
+    "closed": 0
+  },
+  "current": {
+    "applied": 0,
+    "screened": 0,
+    "interviewed": 1,
+    "offered": 0,
+    "hired": 0,
+    "withdrawn": 1,
+    "closed": 0
+  },
+  "conversion_from_applied": {
+    "applied": 1.0,
+    "screened": 0.5,
+    "interviewed": 0.5,
+    "offered": 0.0,
+    "hired": 0.0
+  },
+  "median_hours_from_applied": {
+    "screened": 24.0,
+    "interviewed": 48.0,
+    "offered": null,
+    "hired": null
+  }
+}
